@@ -1,0 +1,1 @@
+Welcome to the Mods Studio2 wiki!
