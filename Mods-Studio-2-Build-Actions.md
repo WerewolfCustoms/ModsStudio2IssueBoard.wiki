@@ -1,6 +1,6 @@
 # Mods Studio 2 Build Actions
 
-1. [CopyFile](##CopyFile)
+1. [CopyFile](#copyfile)
 
 ## CopyFile
 Copies file(s) from one location to another
