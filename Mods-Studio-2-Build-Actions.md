@@ -2,7 +2,7 @@
 
 1. [CopyFile](#copyfile)
 
-## CopyFile
+## 1. CopyFile
 Copies file(s) from one location to another
 
 If the paths start with `\` it's assumed source is relative to the mod build folder.
