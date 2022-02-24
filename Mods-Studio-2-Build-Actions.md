@@ -40,3 +40,11 @@ new CopyFile()
   },
 },
 ```
+### Example explanation
+These examples are taken from our `AiTrafficSkin` template. This is a template that comes as default with Mods Studio 2. You can find it if you open your Mods Studio 2 installation directory, and navigate to `Data\ModProjects\ETS2\Templates\AiTrafficSkin`. This is the contents of the template folder:
+
+![2022-02-24 19_56_57-AiTrafficSkin](https://user-images.githubusercontent.com/8348467/155589753-9af09264-f4a6-4478-b6e1-8f593a0d9c3b.png)
+
+The above example contains only one copy pair that specifies to copy all files from the "From" folder to the "To" folder.
+Both From and To paths contain variables - `{{VehicleModel}}` and `{{InternalName}}`. All MS2 build actions resolve all variables prior to execution.
+So, after resolving the {{VehicleModel}}
