@@ -30,13 +30,13 @@ child folders. Otherwise it's contained to top directory only.
 ```
 new CopyFile()
 {
-    Paths = new List<CopyPair>()
+  Paths = new List<CopyPair>()
+  {
+    new CopyPair()
     {
-        new CopyPair()
-        {
-            From = @"{{VehicleModel}}\vehicle\ai\truck\ms2\",
-            To = @"vehicle\ai\ms2\{{InternalName}}\"
-        },
-    }
+      From = @"{{VehicleModel}}\vehicle\ai\truck\ms2\",
+      To = @"vehicle\ai\ms2\{{InternalName}}\"
+    },
+  }
 },
 ```
