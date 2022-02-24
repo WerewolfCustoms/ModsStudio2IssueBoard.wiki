@@ -37,6 +37,6 @@ new CopyFile()
       From = @"{{VehicleModel}}\vehicle\ai\truck\ms2\",
       To = @"vehicle\ai\ms2\{{InternalName}}\"
     },
-  }
+  },
 },
 ```
