@@ -15,7 +15,7 @@ In that case, "To" has to be a path to a folder.
 If the search pattern is empty or `*.*`, the copy operation will be recursive over all
 child folders. Otherwise it's contained to top directory only.
 
-XML Example:
+### XML Example:
 ```
 <Action xsi:type="CopyFile">
   <Paths>
